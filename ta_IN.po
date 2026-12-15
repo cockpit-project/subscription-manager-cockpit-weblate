@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhsm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2015-09-25 03:35-0400\n"
 "Last-Translator: John Sefler <jsefler@redhat.com>\n"
 "Language-Team: Tamil <https://translate.fedoraproject.org/projects/cockpit/"
@@ -23,262 +23,10 @@ msgstr ""
 
 # translation auto-copied from project subscription-manager, version 1.11.X,
 # document keys
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-#, fuzzy
-#| msgid "Product Name:"
-msgid "Product name"
-msgstr "தயாரிப்பு பெயர்:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "சந்தாபடுத்தப்பட்டது"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:57
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed"
-msgstr "பகுதி சந்தாபடுத்தப்பட்டது"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:59
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed ($0)"
-msgstr "பகுதி சந்தாபடுத்தப்பட்டது"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:63
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed"
-msgstr "சந்தாபடுத்தப்படவில்லை"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:65
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed ($0)"
-msgstr "சந்தாபடுத்தப்படவில்லை"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:70
-#, fuzzy
-#| msgid "Unknown"
-msgid "Unknown status"
-msgstr "தெரியாத"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "தெரியாத"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:123
-#, fuzzy
-#| msgid "Product ID:"
-msgid "Product ID"
-msgstr "தயாரிப்பு ID:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "பதிப்பு"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "கட்டமைப்பு"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "நிலை"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:143
-#, fuzzy
-#| msgid "Starts:"
-msgid "Starts"
-msgstr "தொடங்குவது:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:147
-#, fuzzy
-#| msgid "Ends:"
-msgid "Ends"
-msgstr "முடிவத:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-#, fuzzy
-#| msgid "Installed Products"
-msgid "Installed products"
-msgstr "நிறுவப்பட்ட தயாரிப்புகள்"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:176
-#, fuzzy
-#| msgid "No installed products detected."
-msgid "No installed products detected"
-msgstr "நிறுவப்பட்ட தயாரிப்புகள் கண்டறியப்படவில்லை."
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:253
-#, fuzzy
-#| msgid "Service Level"
-msgid "Service level"
-msgstr "சேவை நிலை"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "பயன்பாடு"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr ""
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:278
-#, fuzzy
-#| msgid "System Status Details"
-msgid "No system purpose attributes set"
-msgstr "கணினி நிலை விவரங்கள்"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:287
-#, fuzzy
-#| msgid "System Type:"
-msgid "System purpose"
-msgstr "கணினி வகை:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:298
-#, fuzzy
-#| msgid "System is not registered."
-msgid "Not registered"
-msgstr "இந்த கணினி பதிவு செய்யப்படவில்லை."
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "பதிவுசெய்யவும்"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:304
-#, fuzzy
-#| msgid "Register"
-msgid "Registered"
-msgstr "பதிவுசெய்யவும்"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:310
-#, fuzzy
-#| msgid "_Unregister"
-msgid "Unregister"
-msgstr "பதிவுநீக்கு (_U)"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "நிறுவனம்"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "கணினியை பதிவுசெய்யவும்"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:507
-#, fuzzy
-#| msgid "Update"
-msgid "Updating"
-msgstr "புதுப்பி"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:508
-#, fuzzy
-#| msgid "Removing subscription. Please wait."
-msgid "Retrieving subscription status..."
-msgstr "சந்தாவை அகற்றுகிறது. காத்திருக்கவும்."
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:521
-#, fuzzy
-#| msgid "Unable to reach the server at %s:%s%s"
-msgid "Unable to the reach the rhsm service."
-msgstr "%s:%s%s இல் சேவையகத்தை அடைய முடியவில்லை"
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr ""
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:526
-#, fuzzy
-#| msgid "Unable to continue migration!"
-msgid "Unable to connect"
-msgstr "இடப்பெயர்வை அமைவாக்கம் செய்ய முடியவில்லை!"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -316,6 +64,10 @@ msgstr ""
 
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
+msgstr ""
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
 msgstr ""
 
 #: src/subscriptions-client.js:454
@@ -463,6 +215,254 @@ msgstr ""
 
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+#, fuzzy
+#| msgid "Product Name:"
+msgid "Product name"
+msgstr "தயாரிப்பு பெயர்:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "சந்தாபடுத்தப்பட்டது"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:57
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed"
+msgstr "பகுதி சந்தாபடுத்தப்பட்டது"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:59
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed ($0)"
+msgstr "பகுதி சந்தாபடுத்தப்பட்டது"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:63
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed"
+msgstr "சந்தாபடுத்தப்படவில்லை"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:65
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed ($0)"
+msgstr "சந்தாபடுத்தப்படவில்லை"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:70
+#, fuzzy
+#| msgid "Unknown"
+msgid "Unknown status"
+msgstr "தெரியாத"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:123
+#, fuzzy
+#| msgid "Product ID:"
+msgid "Product ID"
+msgstr "தயாரிப்பு ID:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "பதிப்பு"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "கட்டமைப்பு"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "நிலை"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:143
+#, fuzzy
+#| msgid "Starts:"
+msgid "Starts"
+msgstr "தொடங்குவது:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:147
+#, fuzzy
+#| msgid "Ends:"
+msgid "Ends"
+msgstr "முடிவத:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+#, fuzzy
+#| msgid "Installed Products"
+msgid "Installed products"
+msgstr "நிறுவப்பட்ட தயாரிப்புகள்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:176
+#, fuzzy
+#| msgid "No installed products detected."
+msgid "No installed products detected"
+msgstr "நிறுவப்பட்ட தயாரிப்புகள் கண்டறியப்படவில்லை."
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:253
+#, fuzzy
+#| msgid "Service Level"
+msgid "Service level"
+msgstr "சேவை நிலை"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "பயன்பாடு"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr ""
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:278
+#, fuzzy
+#| msgid "System Status Details"
+msgid "No system purpose attributes set"
+msgstr "கணினி நிலை விவரங்கள்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:287
+#, fuzzy
+#| msgid "System Type:"
+msgid "System purpose"
+msgstr "கணினி வகை:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:298
+#, fuzzy
+#| msgid "System is not registered."
+msgid "Not registered"
+msgstr "இந்த கணினி பதிவு செய்யப்படவில்லை."
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "பதிவுசெய்யவும்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:304
+#, fuzzy
+#| msgid "Register"
+msgid "Registered"
+msgstr "பதிவுசெய்யவும்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:310
+#, fuzzy
+#| msgid "_Unregister"
+msgid "Unregister"
+msgstr "பதிவுநீக்கு (_U)"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "நிறுவனம்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "கணினியை பதிவுசெய்யவும்"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:507
+#, fuzzy
+#| msgid "Update"
+msgid "Updating"
+msgstr "புதுப்பி"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:508
+#, fuzzy
+#| msgid "Removing subscription. Please wait."
+msgid "Retrieving subscription status..."
+msgstr "சந்தாவை அகற்றுகிறது. காத்திருக்கவும்."
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:521
+#, fuzzy
+#| msgid "Unable to reach the server at %s:%s%s"
+msgid "Unable to the reach the rhsm service."
+msgstr "%s:%s%s இல் சேவையகத்தை அடைய முடியவில்லை"
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr ""
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:526
+#, fuzzy
+#| msgid "Unable to continue migration!"
+msgid "Unable to connect"
+msgstr "இடப்பெயர்வை அமைவாக்கம் செய்ய முடியவில்லை!"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
 msgstr ""
 
 #: src/subscriptions-register.jsx:45

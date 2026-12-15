@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhsm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2015-09-25 02:52-0400\n"
 "Last-Translator: John Sefler <jsefler@redhat.com>\n"
 "Language-Team: Punjabi <https://translate.fedoraproject.org/projects/cockpit/"
@@ -25,262 +25,10 @@ msgstr ""
 
 # translation auto-copied from project subscription-manager, version 1.11.X,
 # document keys
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-#, fuzzy
-#| msgid "Product Name:"
-msgid "Product name"
-msgstr "ਉਤਪਾਦ ਨਾਂ:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "ਮੈਂਬਰੀ ਵਾਲਾ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:57
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed"
-msgstr "ਅਧੂਰਾ ਮੈਂਬਰ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:59
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed ($0)"
-msgstr "ਅਧੂਰਾ ਮੈਂਬਰ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:63
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed"
-msgstr "ਮੈਂਬਰੀ ਨਹੀਂ ਲਈ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:65
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed ($0)"
-msgstr "ਮੈਂਬਰੀ ਨਹੀਂ ਲਈ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:70
-#, fuzzy
-#| msgid "Unknown"
-msgid "Unknown status"
-msgstr "ਅਣਪਛਾਤਾ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "ਅਣਪਛਾਤਾ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:123
-#, fuzzy
-#| msgid "Product ID:"
-msgid "Product ID"
-msgstr "ਉਤਪਾਦ ID:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "ਸੰਸਕਰਣ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "ਢਾਂਚਾ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "ਹਾਲਾਤ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:143
-#, fuzzy
-#| msgid "Starts:"
-msgid "Starts"
-msgstr "ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:147
-#, fuzzy
-#| msgid "Ends:"
-msgid "Ends"
-msgstr "ਖਤਮ ਹੁੰਦਾ ਹੈ:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-#, fuzzy
-#| msgid "Installed Products"
-msgid "Installed products"
-msgstr "ਇੰਸਟਾਲ ਕੀਤੇ ਉਤਪਾਦ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:176
-#, fuzzy
-#| msgid "No installed products detected."
-msgid "No installed products detected"
-msgstr "ਕੋਈ ਇੰਸਟਾਲ ਕੀਤਾ ਉਤਪਾਦ ਨਹੀਂ ਲੱਭਿਆ।"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:253
-#, fuzzy
-#| msgid "Service Level"
-msgid "Service level"
-msgstr "ਸੇਵਾ ਪੱਧਰ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "ਵਰਤੋਂ"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr ""
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:278
-#, fuzzy
-#| msgid "System Status Details"
-msgid "No system purpose attributes set"
-msgstr "ਸਿਸਟਮ ਹਾਲਾਤ ਵੇਰਵੇ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:287
-#, fuzzy
-#| msgid "System Type:"
-msgid "System purpose"
-msgstr "ਸਿਸਟਮ ਕਿਸਮ:"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:298
-#, fuzzy
-#| msgid "System is not registered."
-msgid "Not registered"
-msgstr "ਸਿਸਟਮ ਦਰਜ ਨਹੀਂ ਹੈ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "ਦਰਜ ਕਰੋ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:304
-#, fuzzy
-#| msgid "Register"
-msgid "Registered"
-msgstr "ਦਰਜ ਕਰੋ"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:310
-#, fuzzy
-#| msgid "_Unregister"
-msgid "Unregister"
-msgstr "ਅਨ-ਰਜਿਸਟਰ (_U)"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "ਸੰਗਠਨ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "ਸਿਸਟਮ ਦਰਜ ਕਰੋ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:507
-#, fuzzy
-#| msgid "Update"
-msgid "Updating"
-msgstr "ਅੱਪਡੇਟ"
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:508
-#, fuzzy
-#| msgid "Removing subscription. Please wait."
-msgid "Retrieving subscription status..."
-msgstr "ਮੈਂਬਰੀ ਹਟਾ ਰਿਹਾ। ਕਿਰਪਾ ਕਰ ਕੇ ਉਡੀਕੋ।"
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:521
-#, fuzzy
-#| msgid "Unable to reach the server at %s:%s%s"
-msgid "Unable to the reach the rhsm service."
-msgstr "%s:%s%s ਤੇ ਸਰਵਰ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕਿਆ"
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr ""
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.11.X,
-# document keys
-#: src/subscriptions-view.jsx:526
-#, fuzzy
-#| msgid "Unable to continue migration!"
-msgid "Unable to connect"
-msgstr "ਪ੍ਰਵਾਸ ਜਾਰੀ ਰੱਖਣ ਤੋਂ ਅਸਮਰੱਥ!"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -318,6 +66,10 @@ msgstr ""
 
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
+msgstr ""
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
 msgstr ""
 
 #: src/subscriptions-client.js:454
@@ -465,6 +217,254 @@ msgstr ""
 
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+#, fuzzy
+#| msgid "Product Name:"
+msgid "Product name"
+msgstr "ਉਤਪਾਦ ਨਾਂ:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "ਮੈਂਬਰੀ ਵਾਲਾ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:57
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed"
+msgstr "ਅਧੂਰਾ ਮੈਂਬਰ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:59
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed ($0)"
+msgstr "ਅਧੂਰਾ ਮੈਂਬਰ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:63
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed"
+msgstr "ਮੈਂਬਰੀ ਨਹੀਂ ਲਈ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:65
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed ($0)"
+msgstr "ਮੈਂਬਰੀ ਨਹੀਂ ਲਈ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:70
+#, fuzzy
+#| msgid "Unknown"
+msgid "Unknown status"
+msgstr "ਅਣਪਛਾਤਾ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:123
+#, fuzzy
+#| msgid "Product ID:"
+msgid "Product ID"
+msgstr "ਉਤਪਾਦ ID:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "ਸੰਸਕਰਣ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "ਢਾਂਚਾ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "ਹਾਲਾਤ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:143
+#, fuzzy
+#| msgid "Starts:"
+msgid "Starts"
+msgstr "ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:147
+#, fuzzy
+#| msgid "Ends:"
+msgid "Ends"
+msgstr "ਖਤਮ ਹੁੰਦਾ ਹੈ:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+#, fuzzy
+#| msgid "Installed Products"
+msgid "Installed products"
+msgstr "ਇੰਸਟਾਲ ਕੀਤੇ ਉਤਪਾਦ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:176
+#, fuzzy
+#| msgid "No installed products detected."
+msgid "No installed products detected"
+msgstr "ਕੋਈ ਇੰਸਟਾਲ ਕੀਤਾ ਉਤਪਾਦ ਨਹੀਂ ਲੱਭਿਆ।"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:253
+#, fuzzy
+#| msgid "Service Level"
+msgid "Service level"
+msgstr "ਸੇਵਾ ਪੱਧਰ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "ਵਰਤੋਂ"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr ""
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:278
+#, fuzzy
+#| msgid "System Status Details"
+msgid "No system purpose attributes set"
+msgstr "ਸਿਸਟਮ ਹਾਲਾਤ ਵੇਰਵੇ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:287
+#, fuzzy
+#| msgid "System Type:"
+msgid "System purpose"
+msgstr "ਸਿਸਟਮ ਕਿਸਮ:"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:298
+#, fuzzy
+#| msgid "System is not registered."
+msgid "Not registered"
+msgstr "ਸਿਸਟਮ ਦਰਜ ਨਹੀਂ ਹੈ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "ਦਰਜ ਕਰੋ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:304
+#, fuzzy
+#| msgid "Register"
+msgid "Registered"
+msgstr "ਦਰਜ ਕਰੋ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:310
+#, fuzzy
+#| msgid "_Unregister"
+msgid "Unregister"
+msgstr "ਅਨ-ਰਜਿਸਟਰ (_U)"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "ਸੰਗਠਨ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "ਸਿਸਟਮ ਦਰਜ ਕਰੋ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:507
+#, fuzzy
+#| msgid "Update"
+msgid "Updating"
+msgstr "ਅੱਪਡੇਟ"
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:508
+#, fuzzy
+#| msgid "Removing subscription. Please wait."
+msgid "Retrieving subscription status..."
+msgstr "ਮੈਂਬਰੀ ਹਟਾ ਰਿਹਾ। ਕਿਰਪਾ ਕਰ ਕੇ ਉਡੀਕੋ।"
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:521
+#, fuzzy
+#| msgid "Unable to reach the server at %s:%s%s"
+msgid "Unable to the reach the rhsm service."
+msgstr "%s:%s%s ਤੇ ਸਰਵਰ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕਿਆ"
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr ""
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.11.X,
+# document keys
+#: src/subscriptions-view.jsx:526
+#, fuzzy
+#| msgid "Unable to continue migration!"
+msgid "Unable to connect"
+msgstr "ਪ੍ਰਵਾਸ ਜਾਰੀ ਰੱਖਣ ਤੋਂ ਅਸਮਰੱਥ!"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
 msgstr ""
 
 #: src/subscriptions-register.jsx:45
