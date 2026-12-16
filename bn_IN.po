@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhsm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 18:00+0000\n"
+"POT-Creation-Date: 2026-12-15 22:10+0000\n"
 "PO-Revision-Date: 2015-09-25 03:30-0400\n"
 "Last-Translator: John Sefler <jsefler@redhat.com>\n"
 "Language-Team: Bengali (India) <https://translate.fedoraproject.org/projects/"
@@ -22,11 +22,259 @@ msgid "Subscriptions"
 msgstr ""
 
 # translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+#, fuzzy
+#| msgid "Product Name:"
+msgid "Product name"
+msgstr "প্রোডাক্টের নাম:"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "সাবস্ক্রাইব করা"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
 # document keys, author Runa Bhattacharjee
-#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
-#: src/subscriptions-view.jsx:81
+#: src/subscriptions-view.jsx:57
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed"
+msgstr "আংশিক সাবস্ক্রিপশন উপস্থিত"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:59
+#, fuzzy
+#| msgid "Partially Subscribed"
+msgid "Partially subscribed ($0)"
+msgstr "আংশিক সাবস্ক্রিপশন উপস্থিত"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:63
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed"
+msgstr "সাবস্ক্রাইব করা নয়"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:65
+#, fuzzy
+#| msgid "Not Subscribed"
+msgid "Not subscribed ($0)"
+msgstr "সাবস্ক্রাইব করা নয়"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:70
+#, fuzzy
+#| msgid "Unknown"
+msgid "Unknown status"
+msgstr "অজানা"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
+#: src/subscriptions-client.js:34
 msgid "Unknown"
 msgstr "অজানা"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:123
+#, fuzzy
+#| msgid "Product ID:"
+msgid "Product ID"
+msgstr "প্রোডাক্ট ID:"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "সংস্করণ"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "আর্কিটেকচার"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "অবস্থা"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:143
+#, fuzzy
+#| msgid "Starts:"
+msgid "Starts"
+msgstr "অারম্ভ:"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:147
+#, fuzzy
+#| msgid "Ends:"
+msgid "Ends"
+msgstr "সমাপ্তি:"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+#, fuzzy
+#| msgid "Installed Products"
+msgid "Installed products"
+msgstr "ইনস্টল করা উৎপাদন"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:176
+#, fuzzy
+#| msgid "No installed products detected."
+msgid "No installed products detected"
+msgstr "ইনস্টল করা কোনো উৎপাদন সনাক্ত করা যায়নি।"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:253
+#, fuzzy
+#| msgid "Service Level"
+msgid "Service level"
+msgstr "পরিসেবার স্তর"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "ব্যবহার প্রণালী"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr ""
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:278
+#, fuzzy
+#| msgid "System Status Details"
+msgid "No system purpose attributes set"
+msgstr "সিস্টেম স্ট্যাটাসের বিস্তারিত"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:287
+#, fuzzy
+#| msgid "System Type:"
+msgid "System purpose"
+msgstr "সিস্টেমের ধরন:"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author bnin
+#: src/subscriptions-view.jsx:298
+#, fuzzy
+#| msgid "System is not registered."
+msgid "Not registered"
+msgstr "সিস্টেমটি নিবন্ধিত নয়।"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "নিবন্ধন"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:304
+#, fuzzy
+#| msgid "Register"
+msgid "Registered"
+msgstr "নিবন্ধন"
+
+#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
+msgid "Unregistering"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:310
+#, fuzzy
+#| msgid "_Unregister"
+msgid "Unregister"
+msgstr "নিবন্ধন বাতিল করুন (_U)"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "প্রতিষ্ঠান"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "সিস্টেম নিবন্ধন"
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys
+#: src/subscriptions-view.jsx:507
+#, fuzzy
+#| msgid "Update"
+msgid "Updating"
+msgstr "আপডেট করুন"
+
+#: src/subscriptions-view.jsx:508
+#, fuzzy
+#| msgid "Removing subscription. Please wait."
+msgid "Retrieving subscription status..."
+msgstr "সাবস্ক্রিপশন মোছা হচ্ছে। দয়া করে অপেক্ষা করুন।"
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+
+# translation auto-copied from project subscription-manager, version 1.9.X,
+# document keys, author Runa Bhattacharjee
+#: src/subscriptions-view.jsx:521
+#, fuzzy
+#| msgid "Unable to reach the server at %s:%s%s"
+msgid "Unable to the reach the rhsm service."
+msgstr "%s:%s%s-এ উপস্থিত সার্ভারের সাথে সংযোগ করতে সমস্যা"
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr ""
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr ""
+
+#: src/subscriptions-view.jsx:526
+#, fuzzy
+#| msgid "Unable to continue migration!"
+msgid "Unable to connect"
+msgstr "স্থানান্তর অবিরত রাখতে অক্ষম!"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -64,10 +312,6 @@ msgstr ""
 
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
-msgstr ""
-
-#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
-msgid "Unregistering"
 msgstr ""
 
 #: src/subscriptions-client.js:454
@@ -215,250 +459,6 @@ msgstr ""
 
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-#, fuzzy
-#| msgid "Product Name:"
-msgid "Product name"
-msgstr "প্রোডাক্টের নাম:"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "সাবস্ক্রাইব করা"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:57
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed"
-msgstr "আংশিক সাবস্ক্রিপশন উপস্থিত"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:59
-#, fuzzy
-#| msgid "Partially Subscribed"
-msgid "Partially subscribed ($0)"
-msgstr "আংশিক সাবস্ক্রিপশন উপস্থিত"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:63
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed"
-msgstr "সাবস্ক্রাইব করা নয়"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:65
-#, fuzzy
-#| msgid "Not Subscribed"
-msgid "Not subscribed ($0)"
-msgstr "সাবস্ক্রাইব করা নয়"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:70
-#, fuzzy
-#| msgid "Unknown"
-msgid "Unknown status"
-msgstr "অজানা"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:123
-#, fuzzy
-#| msgid "Product ID:"
-msgid "Product ID"
-msgstr "প্রোডাক্ট ID:"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "সংস্করণ"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "আর্কিটেকচার"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "অবস্থা"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:143
-#, fuzzy
-#| msgid "Starts:"
-msgid "Starts"
-msgstr "অারম্ভ:"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:147
-#, fuzzy
-#| msgid "Ends:"
-msgid "Ends"
-msgstr "সমাপ্তি:"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-#, fuzzy
-#| msgid "Installed Products"
-msgid "Installed products"
-msgstr "ইনস্টল করা উৎপাদন"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:176
-#, fuzzy
-#| msgid "No installed products detected."
-msgid "No installed products detected"
-msgstr "ইনস্টল করা কোনো উৎপাদন সনাক্ত করা যায়নি।"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:253
-#, fuzzy
-#| msgid "Service Level"
-msgid "Service level"
-msgstr "পরিসেবার স্তর"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "ব্যবহার প্রণালী"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr ""
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:278
-#, fuzzy
-#| msgid "System Status Details"
-msgid "No system purpose attributes set"
-msgstr "সিস্টেম স্ট্যাটাসের বিস্তারিত"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:287
-#, fuzzy
-#| msgid "System Type:"
-msgid "System purpose"
-msgstr "সিস্টেমের ধরন:"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author bnin
-#: src/subscriptions-view.jsx:298
-#, fuzzy
-#| msgid "System is not registered."
-msgid "Not registered"
-msgstr "সিস্টেমটি নিবন্ধিত নয়।"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "নিবন্ধন"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:304
-#, fuzzy
-#| msgid "Register"
-msgid "Registered"
-msgstr "নিবন্ধন"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:310
-#, fuzzy
-#| msgid "_Unregister"
-msgid "Unregister"
-msgstr "নিবন্ধন বাতিল করুন (_U)"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "প্রতিষ্ঠান"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "সিস্টেম নিবন্ধন"
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys
-#: src/subscriptions-view.jsx:507
-#, fuzzy
-#| msgid "Update"
-msgid "Updating"
-msgstr "আপডেট করুন"
-
-#: src/subscriptions-view.jsx:508
-#, fuzzy
-#| msgid "Removing subscription. Please wait."
-msgid "Retrieving subscription status..."
-msgstr "সাবস্ক্রিপশন মোছা হচ্ছে। দয়া করে অপেক্ষা করুন।"
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-
-# translation auto-copied from project subscription-manager, version 1.9.X,
-# document keys, author Runa Bhattacharjee
-#: src/subscriptions-view.jsx:521
-#, fuzzy
-#| msgid "Unable to reach the server at %s:%s%s"
-msgid "Unable to the reach the rhsm service."
-msgstr "%s:%s%s-এ উপস্থিত সার্ভারের সাথে সংযোগ করতে সমস্যা"
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr ""
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr ""
-
-#: src/subscriptions-view.jsx:526
-#, fuzzy
-#| msgid "Unable to continue migration!"
-msgid "Unable to connect"
-msgstr "স্থানান্তর অবিরত রাখতে অক্ষম!"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
 msgstr ""
 
 #: src/subscriptions-register.jsx:45
