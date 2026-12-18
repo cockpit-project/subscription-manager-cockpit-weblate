@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 08:54+0000\n"
-"PO-Revision-Date: 2026-05-17 10:15+0000\n"
+"PO-Revision-Date: 2026-12-18 19:27+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/cockpit/"
 "subscription-manager-cockpit/sv/>\n"
@@ -30,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/index.html:9 src/manifest.json:0
 msgid "Subscriptions"
@@ -387,16 +387,12 @@ msgstr ""
 "prenumerationshanteraren är installerad. Rapporterad status: $0 ($1)"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Proxy Password"
 msgid "Show password"
-msgstr "Proxy lösenord"
+msgstr "Visa lösenord"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Password"
 msgid "Hide password"
-msgstr "Lösenord"
+msgstr "Dölj lösenord"
 
 #: src/subscriptions-register.jsx:76
 msgid "Proxy Location"
