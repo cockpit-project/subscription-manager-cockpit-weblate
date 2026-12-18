@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 08:54+0000\n"
-"PO-Revision-Date: 2026-05-17 10:15+0000\n"
+"PO-Revision-Date: 2026-12-18 08:33+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
 "cockpit/subscription-manager-cockpit/ro/>\n"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/index.html:9 src/manifest.json:0
 msgid "Subscriptions"
@@ -399,16 +399,12 @@ msgstr ""
 "instalat programul de gestionare a abonamentelor. Starea raportată: $0 ($1)"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Proxy Password"
 msgid "Show password"
-msgstr "Parola proxy"
+msgstr "Afișează parola"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Password"
 msgid "Hide password"
-msgstr "Parola"
+msgstr "Ascunde parola"
 
 #: src/subscriptions-register.jsx:76
 msgid "Proxy Location"
