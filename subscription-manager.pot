@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 08:45+0000\n"
+"POT-Creation-Date: 2026-12-21 09:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -179,136 +179,6 @@ msgid ""
 "is installed. Reported status: $0 ($1)"
 msgstr ""
 
-#: src/subscriptions-register.jsx:47
-msgid "Show password"
-msgstr ""
-
-#: src/subscriptions-register.jsx:47
-msgid "Hide password"
-msgstr ""
-
-#: src/subscriptions-register.jsx:76
-msgid "Proxy Location"
-msgstr ""
-
-#: src/subscriptions-register.jsx:78
-msgid "hostname:port"
-msgstr ""
-
-#: src/subscriptions-register.jsx:83
-msgid "Proxy Username"
-msgstr ""
-
-#: src/subscriptions-register.jsx:90
-msgid "Proxy Password"
-msgstr ""
-
-#: src/subscriptions-register.jsx:100 src/insights.jsx:506
-msgid "Insights"
-msgstr ""
-
-#: src/subscriptions-register.jsx:103
-msgid "Connect this system to $0."
-msgstr ""
-
-#: src/subscriptions-register.jsx:110 src/insights.jsx:152
-msgid "The $0 package will be installed."
-msgstr ""
-
-#: src/subscriptions-register.jsx:123
-msgid "Username"
-msgstr ""
-
-#: src/subscriptions-register.jsx:129
-msgid "Password"
-msgstr ""
-
-#: src/subscriptions-register.jsx:146
-msgid "Activation Key"
-msgstr ""
-
-#: src/subscriptions-register.jsx:148
-msgid "key_one,key_two"
-msgstr ""
-
-#: src/subscriptions-register.jsx:152
-msgid "Organization ID"
-msgstr ""
-
-#: src/subscriptions-register.jsx:163
-msgid "Default"
-msgstr ""
-
-#: src/subscriptions-register.jsx:164
-msgid "Custom URL"
-msgstr ""
-
-#: src/subscriptions-register.jsx:168
-msgid "URL"
-msgstr ""
-
-#: src/subscriptions-register.jsx:179
-msgid "Use proxy server"
-msgstr ""
-
-#: src/subscriptions-register.jsx:184
-msgid "Method"
-msgstr ""
-
-#: src/subscriptions-register.jsx:188
-msgid "Account"
-msgstr ""
-
-#: src/subscriptions-register.jsx:194
-msgid "Activation key"
-msgstr ""
-
-#: src/subscriptions-client.js:213
-msgid "'Organization' is required when using activation keys"
-msgstr ""
-
-#: src/subscriptions-client.js:237
-msgid ""
-"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-
-#: src/subscriptions-client.js:272
-msgid ""
-"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-
-#: src/subscriptions-client.js:308
-msgid "Starting registration service ..."
-msgstr ""
-
-#: src/subscriptions-client.js:327
-msgid "Registering using activation key ..."
-msgstr ""
-
-#: src/subscriptions-client.js:348
-msgid "Registering using username and password ..."
-msgstr ""
-
-#: src/subscriptions-client.js:377
-msgid "Stopping registration service ..."
-msgstr ""
-
-#: src/subscriptions-client.js:401
-msgid "Saving configuration ..."
-msgstr ""
-
-#: src/subscriptions-client.js:421
-msgid "Updating status ..."
-msgstr ""
-
-#: src/subscriptions-client.js:454
-msgid "not-found"
-msgstr ""
-
-#: src/subscriptions-client.js:490
-msgid "Corrupted JSON with status"
-msgstr ""
-
 #: src/insights.jsx:76
 msgid "Error"
 msgstr ""
@@ -332,6 +202,10 @@ msgid ""
 "Proactively identify and remediate threats to security, performance, "
 "availability, and stability with Red Hat Insights — with predictive "
 "analytics, avoid problems and unplanned downtime in your Red Hat environment."
+msgstr ""
+
+#: src/insights.jsx:152 src/subscriptions-register.jsx:110
+msgid "The $0 package will be installed."
 msgstr ""
 
 #: src/insights.jsx:154
@@ -434,6 +308,132 @@ msgstr ""
 
 #: src/insights.jsx:501
 msgid "Not connected"
+msgstr ""
+
+#: src/insights.jsx:506 src/subscriptions-register.jsx:100
+msgid "Insights"
+msgstr ""
+
+#: src/subscriptions-client.js:213
+msgid "'Organization' is required when using activation keys"
+msgstr ""
+
+#: src/subscriptions-client.js:237
+msgid ""
+"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
+msgstr ""
+
+#: src/subscriptions-client.js:272
+msgid ""
+"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
+msgstr ""
+
+#: src/subscriptions-client.js:308
+msgid "Starting registration service ..."
+msgstr ""
+
+#: src/subscriptions-client.js:327
+msgid "Registering using activation key ..."
+msgstr ""
+
+#: src/subscriptions-client.js:348
+msgid "Registering using username and password ..."
+msgstr ""
+
+#: src/subscriptions-client.js:377
+msgid "Stopping registration service ..."
+msgstr ""
+
+#: src/subscriptions-client.js:401
+msgid "Saving configuration ..."
+msgstr ""
+
+#: src/subscriptions-client.js:421
+msgid "Updating status ..."
+msgstr ""
+
+#: src/subscriptions-client.js:454
+msgid "not-found"
+msgstr ""
+
+#: src/subscriptions-client.js:490
+msgid "Corrupted JSON with status"
+msgstr ""
+
+#: src/subscriptions-register.jsx:47
+msgid "Show password"
+msgstr ""
+
+#: src/subscriptions-register.jsx:47
+msgid "Hide password"
+msgstr ""
+
+#: src/subscriptions-register.jsx:76
+msgid "Proxy Location"
+msgstr ""
+
+#: src/subscriptions-register.jsx:78
+msgid "hostname:port"
+msgstr ""
+
+#: src/subscriptions-register.jsx:83
+msgid "Proxy Username"
+msgstr ""
+
+#: src/subscriptions-register.jsx:90
+msgid "Proxy Password"
+msgstr ""
+
+#: src/subscriptions-register.jsx:103
+msgid "Connect this system to $0."
+msgstr ""
+
+#: src/subscriptions-register.jsx:123
+msgid "Username"
+msgstr ""
+
+#: src/subscriptions-register.jsx:129
+msgid "Password"
+msgstr ""
+
+#: src/subscriptions-register.jsx:146
+msgid "Activation Key"
+msgstr ""
+
+#: src/subscriptions-register.jsx:148
+msgid "key_one,key_two"
+msgstr ""
+
+#: src/subscriptions-register.jsx:152
+msgid "Organization ID"
+msgstr ""
+
+#: src/subscriptions-register.jsx:163
+msgid "Default"
+msgstr ""
+
+#: src/subscriptions-register.jsx:164
+msgid "Custom URL"
+msgstr ""
+
+#: src/subscriptions-register.jsx:168
+msgid "URL"
+msgstr ""
+
+#: src/subscriptions-register.jsx:179
+msgid "Use proxy server"
+msgstr ""
+
+#: src/subscriptions-register.jsx:184
+msgid "Method"
+msgstr ""
+
+#: src/subscriptions-register.jsx:188
+msgid "Account"
+msgstr ""
+
+#: src/subscriptions-register.jsx:194
+msgid "Activation key"
 msgstr ""
 
 #: src/manifest.json:0
