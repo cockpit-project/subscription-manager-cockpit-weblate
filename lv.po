@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 09:43+0000\n"
+"POT-Creation-Date: 2026-12-22 09:35+0000\n"
 "PO-Revision-Date: 2026-12-21 11:09+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
@@ -186,6 +186,140 @@ msgstr ""
 "Neizdevās iegūt sistēmas abonementa statusu. Lūdzu, pārliecinieties, ka "
 "subscription-manager ir instalēts. Ziņotais statuss: $0 ($1)"
 
+#: src/subscriptions-register.jsx:47
+msgid "Show password"
+msgstr "Rādīt paroli"
+
+#: src/subscriptions-register.jsx:47
+msgid "Hide password"
+msgstr "Slēpt paroli"
+
+#: src/subscriptions-register.jsx:76
+msgid "Proxy Location"
+msgstr "Starpniekservera atrašanās vieta"
+
+#: src/subscriptions-register.jsx:78
+msgid "hostname:port"
+msgstr "resursdators:ports"
+
+#: src/subscriptions-register.jsx:83
+msgid "Proxy Username"
+msgstr "Starpniekservera lietotājvārds"
+
+#: src/subscriptions-register.jsx:90
+msgid "Proxy Password"
+msgstr "Starpniekservera parole"
+
+#: src/subscriptions-register.jsx:100 src/insights.jsx:506
+msgid "Insights"
+msgstr "Insights"
+
+#: src/subscriptions-register.jsx:103
+msgid "Connect this system to $0."
+msgstr "Savienot šo sistēmu ar $0."
+
+#: src/subscriptions-register.jsx:110 src/insights.jsx:152
+msgid "The $0 package will be installed."
+msgstr "Tiks instalēta pakotne $0."
+
+#: src/subscriptions-register.jsx:123
+msgid "Username"
+msgstr "Lietotājvārds"
+
+#: src/subscriptions-register.jsx:129
+msgid "Password"
+msgstr "Parole"
+
+#: src/subscriptions-register.jsx:146
+msgid "Activation Key"
+msgstr "Aktivizācijas atslēga"
+
+#: src/subscriptions-register.jsx:148
+msgid "key_one,key_two"
+msgstr "atslēga_viens,atslēga_divi"
+
+#: src/subscriptions-register.jsx:152
+msgid "Organization ID"
+msgstr "Organizācijas ID"
+
+#: src/subscriptions-register.jsx:163
+msgid "Default"
+msgstr "Noklusējums"
+
+#: src/subscriptions-register.jsx:164
+msgid "Custom URL"
+msgstr "Pielāgots URL"
+
+#: src/subscriptions-register.jsx:168
+msgid "URL"
+msgstr "URL"
+
+#: src/subscriptions-register.jsx:179
+msgid "Use proxy server"
+msgstr "Izmantot starpniekserveri"
+
+#: src/subscriptions-register.jsx:184
+msgid "Method"
+msgstr "Metode"
+
+#: src/subscriptions-register.jsx:188
+msgid "Account"
+msgstr "Konts"
+
+#: src/subscriptions-register.jsx:194
+msgid "Activation key"
+msgstr "Aktivizācijas atslēga"
+
+#: src/subscriptions-client.js:213
+msgid "'Organization' is required when using activation keys"
+msgstr "Izmantojot aktivizācijas atslēgas, nepieciešama „Organizācija”"
+
+#: src/subscriptions-client.js:237
+msgid ""
+"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
+msgstr ""
+"Nepareizi veidots servera URL; IPv6 adreses sintakse un resursdatora "
+"nosaukums ir savstarpēji izslēdzoši"
+
+#: src/subscriptions-client.js:272
+msgid ""
+"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
+msgstr ""
+"Nepareizi veidots starpniekservera URL; IPv6 adreses sintakse un "
+"resursdatora nosaukums ir savstarpēji izslēdzoši"
+
+#: src/subscriptions-client.js:308
+msgid "Starting registration service ..."
+msgstr "Palaiž reģistrācijas pakalpojumu ..."
+
+#: src/subscriptions-client.js:327
+msgid "Registering using activation key ..."
+msgstr "Reģistrē ar aktivizācijas atslēgu ..."
+
+#: src/subscriptions-client.js:348
+msgid "Registering using username and password ..."
+msgstr "Reģistrē ar lietotājvārdu un paroli ..."
+
+#: src/subscriptions-client.js:377
+msgid "Stopping registration service ..."
+msgstr "Aptur reģistrācijas pakalpojumu ..."
+
+#: src/subscriptions-client.js:401
+msgid "Saving configuration ..."
+msgstr "Saglabā konfigurāciju ..."
+
+#: src/subscriptions-client.js:421
+msgid "Updating status ..."
+msgstr "Atjaunina statusu ..."
+
+#: src/subscriptions-client.js:454
+msgid "not-found"
+msgstr "nav atrasts"
+
+#: src/subscriptions-client.js:490
+msgid "Corrupted JSON with status"
+msgstr "Bojāts JSON ar statusu"
+
 #: src/insights.jsx:76
 msgid "Error"
 msgstr "Kļūda"
@@ -215,10 +349,6 @@ msgstr ""
 "Ar Red Hat Insights proaktīvi atklājiet un novērsiet drošības, veiktspējas, "
 "pieejamības un stabilitātes apdraudējumus — ar prognozējošo analītiku "
 "izvairieties no problēmām un neplānotām dīkstāvēm savā Red Hat vidē."
-
-#: src/insights.jsx:152 src/subscriptions-register.jsx:110
-msgid "The $0 package will be installed."
-msgstr "Tiks instalēta pakotne $0."
 
 #: src/insights.jsx:154
 msgid "The $0 package and $1 other package will be installed."
@@ -325,136 +455,6 @@ msgstr "Savienots ar Insights"
 #: src/insights.jsx:501
 msgid "Not connected"
 msgstr "Nav savienots"
-
-#: src/insights.jsx:506 src/subscriptions-register.jsx:100
-msgid "Insights"
-msgstr "Insights"
-
-#: src/subscriptions-client.js:213
-msgid "'Organization' is required when using activation keys"
-msgstr "Izmantojot aktivizācijas atslēgas, nepieciešama „Organizācija”"
-
-#: src/subscriptions-client.js:237
-msgid ""
-"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-"Nepareizi veidots servera URL; IPv6 adreses sintakse un resursdatora "
-"nosaukums ir savstarpēji izslēdzoši"
-
-#: src/subscriptions-client.js:272
-msgid ""
-"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-"Nepareizi veidots starpniekservera URL; IPv6 adreses sintakse un "
-"resursdatora nosaukums ir savstarpēji izslēdzoši"
-
-#: src/subscriptions-client.js:308
-msgid "Starting registration service ..."
-msgstr "Palaiž reģistrācijas pakalpojumu ..."
-
-#: src/subscriptions-client.js:327
-msgid "Registering using activation key ..."
-msgstr "Reģistrē ar aktivizācijas atslēgu ..."
-
-#: src/subscriptions-client.js:348
-msgid "Registering using username and password ..."
-msgstr "Reģistrē ar lietotājvārdu un paroli ..."
-
-#: src/subscriptions-client.js:377
-msgid "Stopping registration service ..."
-msgstr "Aptur reģistrācijas pakalpojumu ..."
-
-#: src/subscriptions-client.js:401
-msgid "Saving configuration ..."
-msgstr "Saglabā konfigurāciju ..."
-
-#: src/subscriptions-client.js:421
-msgid "Updating status ..."
-msgstr "Atjaunina statusu ..."
-
-#: src/subscriptions-client.js:454
-msgid "not-found"
-msgstr "nav atrasts"
-
-#: src/subscriptions-client.js:490
-msgid "Corrupted JSON with status"
-msgstr "Bojāts JSON ar statusu"
-
-#: src/subscriptions-register.jsx:47
-msgid "Show password"
-msgstr "Rādīt paroli"
-
-#: src/subscriptions-register.jsx:47
-msgid "Hide password"
-msgstr "Slēpt paroli"
-
-#: src/subscriptions-register.jsx:76
-msgid "Proxy Location"
-msgstr "Starpniekservera atrašanās vieta"
-
-#: src/subscriptions-register.jsx:78
-msgid "hostname:port"
-msgstr "resursdators:ports"
-
-#: src/subscriptions-register.jsx:83
-msgid "Proxy Username"
-msgstr "Starpniekservera lietotājvārds"
-
-#: src/subscriptions-register.jsx:90
-msgid "Proxy Password"
-msgstr "Starpniekservera parole"
-
-#: src/subscriptions-register.jsx:103
-msgid "Connect this system to $0."
-msgstr "Savienot šo sistēmu ar $0."
-
-#: src/subscriptions-register.jsx:123
-msgid "Username"
-msgstr "Lietotājvārds"
-
-#: src/subscriptions-register.jsx:129
-msgid "Password"
-msgstr "Parole"
-
-#: src/subscriptions-register.jsx:146
-msgid "Activation Key"
-msgstr "Aktivizācijas atslēga"
-
-#: src/subscriptions-register.jsx:148
-msgid "key_one,key_two"
-msgstr "atslēga_viens,atslēga_divi"
-
-#: src/subscriptions-register.jsx:152
-msgid "Organization ID"
-msgstr "Organizācijas ID"
-
-#: src/subscriptions-register.jsx:163
-msgid "Default"
-msgstr "Noklusējums"
-
-#: src/subscriptions-register.jsx:164
-msgid "Custom URL"
-msgstr "Pielāgots URL"
-
-#: src/subscriptions-register.jsx:168
-msgid "URL"
-msgstr "URL"
-
-#: src/subscriptions-register.jsx:179
-msgid "Use proxy server"
-msgstr "Izmantot starpniekserveri"
-
-#: src/subscriptions-register.jsx:184
-msgid "Method"
-msgstr "Metode"
-
-#: src/subscriptions-register.jsx:188
-msgid "Account"
-msgstr "Konts"
-
-#: src/subscriptions-register.jsx:194
-msgid "Activation key"
-msgstr "Aktivizācijas atslēga"
 
 #: src/manifest.json:0
 msgid "subscriptions"
