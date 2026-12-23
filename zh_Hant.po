@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-22 09:35+0000\n"
-"PO-Revision-Date: 2026-12-17 10:18+0000\n"
+"PO-Revision-Date: 2026-12-23 09:30+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/cockpit/subscription-manager-cockpit/"
@@ -198,16 +198,12 @@ msgstr ""
 "無法取得系統訂閱狀態。 請確認已安裝 subscription-manager。 報告狀態：$0 ($1)"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Proxy Password"
 msgid "Show password"
-msgstr "代理伺服器密碼"
+msgstr "顯示密碼"
 
 #: src/subscriptions-register.jsx:47
-#, fuzzy
-#| msgid "Password"
 msgid "Hide password"
-msgstr "密碼"
+msgstr "隱藏密碼"
 
 #: src/subscriptions-register.jsx:76
 msgid "Proxy Location"
