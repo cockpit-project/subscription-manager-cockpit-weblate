@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 09:08+0000\n"
-"PO-Revision-Date: 2026-12-23 09:30+0000\n"
+"PO-Revision-Date: 2026-12-24 10:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/cockpit/subscription-manager-cockpit/"
@@ -108,7 +108,7 @@ msgstr "服務層級"
 
 #: src/subscriptions-view.jsx:258
 msgid "Usage"
-msgstr "使用方法"
+msgstr "使用率"
 
 #: src/subscriptions-view.jsx:263
 msgid "Role"
@@ -128,7 +128,7 @@ msgstr "系統用途"
 
 #: src/subscriptions-view.jsx:298
 msgid "Not registered"
-msgstr "系統尚未註冊"
+msgstr "未註冊"
 
 #: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
 msgid "Register"
@@ -255,7 +255,7 @@ msgstr "組織 ID"
 
 #: src/subscriptions-register.jsx:163
 msgid "Default"
-msgstr "預設"
+msgstr "預設值"
 
 #: src/subscriptions-register.jsx:164
 msgid "Custom URL"
@@ -333,7 +333,7 @@ msgstr "錯誤"
 
 #: src/insights.jsx:92 src/insights.jsx:307
 msgid "The $0 package is not available from any repository."
-msgstr "$0 套件在任何套件庫中都未提供。"
+msgstr "$0 軟體包在任何軟體庫中都未提供。"
 
 #: src/insights.jsx:95
 msgid ""
@@ -371,7 +371,7 @@ msgstr "附加軟體包："
 
 #: src/insights.jsx:184
 msgid "Removals:"
-msgstr "清除："
+msgstr "移除："
 
 #: src/insights.jsx:191 src/insights.jsx:415 src/insights.jsx:419
 msgid "Details"
@@ -379,7 +379,7 @@ msgstr "詳情"
 
 #: src/insights.jsx:202 src/insights.jsx:213 src/insights.jsx:297
 msgid "Waiting for other software management operations to finish"
-msgstr "等待其他軟件管理操作完成"
+msgstr "等待其他軟體管理動作完成"
 
 #: src/insights.jsx:204 src/insights.jsx:299
 msgid "Checking installed software"
@@ -411,7 +411,7 @@ msgstr "連接"
 
 #: src/insights.jsx:341
 msgid "unknown"
-msgstr "未知"
+msgstr "不明"
 
 #: src/insights.jsx:391
 msgid "The last Insights data upload has failed."
